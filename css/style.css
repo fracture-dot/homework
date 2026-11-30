@@ -5,7 +5,7 @@
 }
 
 body {
-    background-color: #f4f4f8;
+    background-color: #eef3f1;
     font-family: Arial, sans-serif;
 }
 
@@ -29,8 +29,8 @@ body {
     height: 200px;
     top: 0;
     left: 0;
-    background: linear-gradient(to bottom, #2a2d3e, #1a1c28);
-    font-size: 28px;
+    background: linear-gradient(135deg, #1b2a2f, #0d161a);
+    font-size: 30px;
     font-weight: bold;
 }
 
@@ -40,7 +40,7 @@ body {
     top: 0;
     right: 0;
     border-radius: 50%;
-    background: linear-gradient(to bottom, #7b1fa2, black, #e040fb);
+    background: linear-gradient(to right, #4a148c, #9c27b0, #ce93d8);
 }
 
 .button {
@@ -49,10 +49,10 @@ body {
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
-    border-radius: 40px;
+    border-radius: 30px;
     background: linear-gradient(to right, red, green, blue);
-    box-shadow: 15px 15px 20px rgba(0, 0, 0, 0.6);
-    font-size: 28px;
+    box-shadow: 10px 12px 25px rgba(0, 0, 0, 0.5);
+    font-size: 30px;
     font-weight: bold;
 }
 
@@ -62,7 +62,7 @@ body {
     bottom: 0;
     left: 0;
     border-radius: 50%;
-    background: linear-gradient(to bottom, #d0d0d0, black);
+    background: linear-gradient(135deg, #e0e0e0, #333333);
 }
 
 .navy {
@@ -71,7 +71,7 @@ body {
     bottom: 0;
     left: 300px;
     border-radius: 50%;
-    background: linear-gradient(to right, #12082b, #5a1a8c);
+    background: linear-gradient(to bottom, #0b1d51, #3949ab);
 }
 
 .yellow {
@@ -80,7 +80,7 @@ body {
     bottom: 0;
     left: 500px;
     border-radius: 50%;
-    background: #d4d6b0;
+    background: #ffd54f;
     color: black;
 }
 
@@ -90,5 +90,5 @@ body {
     bottom: 0;
     right: 0;
     border-radius: 100px 0 100px 0;
-    background: #d1558f;
+    background: #ff6f91;
 }
